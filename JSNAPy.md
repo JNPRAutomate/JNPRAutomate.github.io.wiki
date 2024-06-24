@@ -1,0 +1,16 @@
+## What Is It? 
+Junos Snapshot Administrator in Python enables you to capture the audit snapshots of your Junos devices. 
+
+## How People Use It
+* Compares snapshot before and after a maintenance window
+* Audit your network devices
+* Integrate with other Python program like Ansible   
+
+## Getting Started
+* [Network Auditing Tool Video](https://www.youtube.com/watch?v=it4HxJq0jR0)
+* [Documentation](https://www.juniper.net/documentation/product/us/en/junos-snapshot-administrator-in-python/)
+* [JNSAPy on Github](https://github.com/Juniper/jsnapy#readme)
+
+## Supported Releases
+*  \>= Junos OS 11.4
+* ALl Junos OS Evolved
