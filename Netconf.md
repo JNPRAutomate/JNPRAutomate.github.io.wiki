@@ -7,11 +7,9 @@ NETCONF (RFC 6241) provides a standards-based approach to network device managem
 * Manage the network
 
 ## Getting Started
-* [Installation Instructions](https://docs.ansible.com/ansible/latest/installation_guide/intro_installation.html)
-* [Documentation](https://www.juniper.net/documentation/us/en/software/junos-ansible/ansible/topics/concept/junos-ansible-modules-overview.html)
-* [Juniper Ansible Collection for Junos OS](https://github.com/Juniper/ansible-junos-stdlib)
-* [Examples on GitHub](https://github.com/Juniper/junosautomation/tree/master/ansible)
+* [Configuration to enable NETCONF over SSH](https://www.juniper.net/documentation/us/en/software/junos/netconf/topics/topic-map/netconf-ssh-connection.html#d10e304)
+* [NETCONF XML Management Protocol Developer Guide](https://www.juniper.net/documentation/us/en/software/junos/netconf/index.html)
 
 ## Supported Releases
-* \>= Junos OS 12.3
+* \>= Junos OS 7.5
 * All Junos OS Evolved
