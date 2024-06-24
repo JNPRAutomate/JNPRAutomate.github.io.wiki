@@ -11,5 +11,5 @@ A Representational State Transfer (REST) interface enables you to securely execu
 * [REST API Guide](https://www.juniper.net/documentation/us/en/software/junos/rest-api/index.html)
 
 ## Supported Releases
-*  >= Junos OS 14.2  
-*  >= Junos OS Evolved 20.2  
+*  />= Junos OS 14.2  
+*  />= Junos OS Evolved 20.2  
