@@ -9,7 +9,7 @@ Terraform is often used to manage virtual infrastructure, like an AWS EC2 instan
 ## Getting Started
 * [JTAF on GitHub](https://github.com/Juniper/junos-terraform)
 * [JTAF introduction Video on Youtube](https://www.youtube.com/watch?v=eH24eCZc7pE)
-* [Terraform Provider for vSRX] (https://registry.terraform.io/providers/Juniper/junos-vsrx/latest)
+* [Terraform Provider for vSRX](https://registry.terraform.io/providers/Juniper/junos-vsrx/latest)
 
 ## Supported Releases
 *  \>= Junos OS 18.4 
