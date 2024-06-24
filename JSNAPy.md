@@ -13,4 +13,4 @@ Junos Snapshot Administrator in Python enables you to capture the audit snapshot
 
 ## Supported Releases
 *  \>= Junos OS 11.4
-* ALl Junos OS Evolved
+* All Junos OS Evolved
