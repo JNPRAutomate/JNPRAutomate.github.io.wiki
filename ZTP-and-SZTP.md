@@ -8,7 +8,7 @@ Zero Touch Provisioning and Secure ZTP allow the user to install a specific soft
 ## Getting Started
 * [ZTP on Junos OS](https://www.juniper.net/documentation/us/en/software/junos/junos-install-upgrade/topics/topic-map/zero-touch-provision.html)
 * [ZTP on Junos OS Evolved](https://www.juniper.net/documentation/us/en/software/junos/junos-install-upgrade-evo/junos-install-upgrade/topics/topic-map/zero-touch-provision.html)
-* [Secure Zero Touch Provisioning] (https://www.juniper.net/documentation/us/en/software/junos/junos-install-upgrade/topics/concept/secure-ztp-understanding.html)
+* [Secure Zero Touching Provisioning] (https://www.juniper.net/documentation/us/en/software/junos/junos-install-upgrade/topics/concept/secure-ztp-understanding.html)
 
 ## Supported Releases
 *  \>= Junos OS 12.2 
