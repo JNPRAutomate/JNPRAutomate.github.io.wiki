@@ -9,8 +9,8 @@ The Ruby based Chef software automates the provisioning and management of comput
 * Orchestrated configuration changes across multiples device types  
 
 ## Getting Started
-* [Chef for Junos OS Release Notes]()
-* [Download netdev Cookbook]()
+* [Chef for Junos OS Release Notes](https://www.juniper.net/documentation/en_US/junos-chef11.10/information-products/topic-collections/release-notes/11.10/chef-for-junos-os-release-notes.pdf)
+* [Download netdev Cookbook](https://supermarket.chef.io/cookbooks/netdev)
 
 ## Supported Releases
 *  \>= Junos OS 14.1  
