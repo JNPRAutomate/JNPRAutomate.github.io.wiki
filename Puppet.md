@@ -5,8 +5,8 @@ Puppet has been EOLed on Junos OS, please go to the Juniper documentation page f
 Puppet, a Ruby-based open-source platform, provides an efficient and scaleable solution for managing the configurations of large numbers of devices.    
 
 ## Getting Started
-* [Puppet for Junos OS Release Notes]()
-* [Puppet for Junos OS Administration Guide]()
+* [Puppet for Junos OS Release Notes](https://www.juniper.net/documentation/en_US/junos-puppet/information-products/topic-collections/release-notes/3.0/junos-puppet-release-notes.pdf)
+* [Puppet for Junos OS Administration Guide](https://www.juniper.net/documentation/us/en/software/junos-puppet/junos-puppet/junos-puppet.pdf)
 
 ## How People Use It With Junos
 * Configuration management 
