@@ -1,5 +1,5 @@
 ## EOL Notification
-Chef has been EOLed on Junos OS, please go to the Juniper documentation page for more information.  
+Chef has been EOLed on Junos OS, please go to the [Juniper documentation page](https://www.juniper.net/documentation/product/us/en/chef-for-junos-os/) for more information.  
 
 ## What Is It? 
 The Ruby based Chef software automates the provisioning and management of compute, networking, and storage resources. Chef software transforms infrastructure into code, enabling you to configure, deploy, and scale in real time, while reducing the risk of human error.  
