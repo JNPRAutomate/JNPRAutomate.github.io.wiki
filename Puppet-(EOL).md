@@ -5,6 +5,10 @@ Puppet, a Ruby-based open-source platform, provides an efficient and scaleable s
 * [Puppet for Junos OS Release Notes]()
 * [Puppet for Junos OS Administration Guide]()
 
+## How People Use It With Junos
+* Configuration management 
+* Improve change management process through auditing. 
+
 ## Supported Releases
 *  \>= Junos OS 12.3  
 *  \>=Junos OS Evolved 19.1
