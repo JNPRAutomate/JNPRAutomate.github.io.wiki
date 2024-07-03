@@ -1,5 +1,5 @@
 ## EOL Notification
-Puppet has been EOLed on Junos OS, please go to the Juniper documentation page for more information.  
+Puppet has been EOLed on Junos OS, please go to the [Juniper documentation page](https://www.juniper.net/documentation/product/us/en/puppet-for-junos-os/) for more information.  
 
 ## What Is It? 
 Puppet, a Ruby-based open-source platform, provides an efficient and scaleable solution for managing the configurations of large numbers of devices.    
