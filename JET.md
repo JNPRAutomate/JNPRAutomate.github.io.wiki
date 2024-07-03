@@ -10,8 +10,8 @@ Juniper Extension Toolkit (JET) provides a standards-based interface for customi
 ## Getting Started
 * [JET Developer Guide]()
 * [Overview of the JET API's]()
-* JET IDL files on GitHub
-* Ephemeral Configuration Database
+* [JET IDL files on GitHub]()
+* [Ephemeral Configuration Database]()
 
 ## Supported Releases
 *  \>= Junos OS 16.1 
