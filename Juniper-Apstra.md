@@ -14,7 +14,7 @@ Juniper software solution that automates data center network design, configurati
 
 ## Getting Started
 * [Short Demo Videos]()
-* [CloudLabs](Hands-on training)()
+* [CloudLabs]() (Hands-on training)
 
 ## Additional Information 
 * [Qualified Devices and OS Versions]()
