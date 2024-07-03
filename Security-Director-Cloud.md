@@ -8,7 +8,7 @@ Juniper's SaaS Solution for Security Management, for Unified Policies across all
 
 ## Key Features/Benefits
 * Firewall Policy Analysis: Allow administrators to maintain an efficient firewall rule base by optimizing rules
-* Dynamic Policy Actions: Rapidly adjust the security posture under changing conditions and streamline threat remedian workflows. 
+* Dynamic Policy Actions: Rapidly adjust the security posture under changing conditions and streamline threat remediation workflows. 
 * Innovative App visibility, Live Threat Maps, etc
 
 ## Getting Started
