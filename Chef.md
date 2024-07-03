@@ -9,7 +9,7 @@ The Ruby based Chef software automates the provisioning and management of comput
 * Orchestrated configuration changes across multiples device types  
 
 ## Getting Started
-* [Chen for Junos OS Release Notes]()
+* [Chef for Junos OS Release Notes]()
 * [Download netdev Cookbook]()
 
 ## Supported Releases
