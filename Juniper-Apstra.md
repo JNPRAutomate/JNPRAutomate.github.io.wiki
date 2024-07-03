@@ -7,9 +7,9 @@ Juniper software solution that automates data center network design, configurati
 * Operate: config deployment, intent validation, day-2 changes
 
 ## Key Features/Benefits
-*Multi-Vendor Support (Juniper, Arista, Cisco, Dell)
-*Juniper Validated Network Designs
-*Intent-Based Networking and Analytics
+* Multi-Vendor Support (Juniper, Arista, Cisco, Dell)
+* Juniper Validated Network Designs
+* Intent-Based Networking and Analytics
 * GUI and/or API's- with API's explorers, SDK's, Terraform, and Ansible
 
 ## Getting Started
