@@ -1,3 +1,5 @@
+# Four types of on-box scripting
+
 ## COMMIT SCRIPTS
 * Generate and display custom warning to the user
 * Generate and log custom system log (syslog) messages
