@@ -1,23 +1,25 @@
-# Four types of on-box scripting
+# ON-BOX SCRIPTING TYPES: COMMIT, OP, EVENT, AND SNMP
 
-## COMMIT SCRIPTS
+## Commit Scripts
 * Generate and display custom warning to the user
 * Generate and log custom system log (syslog) messages
 * Change the configuration to conform to your custom business rules 
 * Generate a commit error and halt the commit operation
 
-## OP SCRIPTS
+## Op Scripts
 * Create custom operational commands
 * Execute a series of operational mode commands
 * Shorten troubleshooting time by gathering operational information and iteratively narrowing down the cause of a network problem
 * Perform controlled configuration changes
 * Monitor the overall status of a device by creating a general operation script that periodically checks network warning parameters, such as high CPU usage.  
 
-## EVENT SCRIPTS
+## Event Scripts
 * Automatically diagnose and fix problems in the network
 * Monitor the overall status of a device
 * Run automatically as part of an event policy that detects periodic error conditions
 * Change the configuration in response to a problem
 
-## SNMP SCRIPTS
+## SNMP Scripts
 *  Support for custom MIBs that are not implemented in Junos OS 
+
+# ON-BOX SUPPORTED SCRIPTING LANGUAGES
