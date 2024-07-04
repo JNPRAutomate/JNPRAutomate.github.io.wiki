@@ -22,4 +22,10 @@
 ## SNMP Scripts
 *  Support for custom MIBs that are not implemented in Junos OS 
 
-# ON-BOX SUPPORTED SCRIPTING LANGUAGES
+
+# ON-BOX SUPPORTED SCRIPTING LANGUAGES: PYTHON, SLAX, AND XSLT
+## Python
+### What is Python on box? 
+
+
+## SLAX
