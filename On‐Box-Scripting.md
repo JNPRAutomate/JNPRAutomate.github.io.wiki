@@ -12,10 +12,10 @@
 * Monitor the overall status of a device by creating a general operation script that periodically checks network warning parameters, such as high CPU usage.  
 
 ## EVENT SCRIPTS
-* [Automatically diagnose and fix problems in the network]()
-* [Monitor the overall status of a device]()
-* [Run automatically as part of an event policy that detects periodic error conditions]()
-* [Change the configuration in response to a problem]()
+* Automatically diagnose and fix problems in the network
+* Monitor the overall status of a device
+* Run automatically as part of an event policy that detects periodic error conditions
+* Change the configuration in response to a problem
 
 ## SNMP SCRIPTS
 *  Support for custom MIBs that are not implemented in Junos OS 
