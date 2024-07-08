@@ -1,3 +1,4 @@
+![NetworkAutomation](https://github.com/JNPRAutomate/JNPRAutomate.github.io/assets/15332231/96811ee5-02be-42a9-a682-fc294fab572c)
 ## Juniper Automation Products
 * [Juniper Apstra](https://github.com/JNPRAutomate/JNPRAutomate.github.io/wiki/Juniper-Apstra)
 * [Juniper Mist Cloud](https://github.com/JNPRAutomate/JNPRAutomate.github.io/wiki/Juniper-Mist-Cloud)
