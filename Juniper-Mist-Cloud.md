@@ -20,3 +20,7 @@ AI-native, cloud management platform focused on delivering a superior user exper
 ## Additional Information 
 * [Sign up for a live demo](https://www.juniper.net/us/en/forms/wired-wireless-aide-demos.html)
 * [Comparison Guide](https://www.juniper.net/us/en/forms/wired-and-wireless-enterprise-solutions-comparison.html)
+
+## Mist GitHub
+Mist Systems: https://github.com/mistsys \
+Mist Automation & Programmability: https://github.com/Mist-Automation-Programmability
