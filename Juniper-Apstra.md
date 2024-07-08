@@ -13,10 +13,10 @@ Juniper software solution that automates data center network design, configurati
 * GUI and/or API's- with API's explorers, SDK's, Terraform, and Ansible
 
 ## Getting Started
-* [Short Demo Videos]()
-* [CloudLabs]() (Hands-on training)
+* [Short Demo Videos](https://www.juniper.net/us/en/dm/apstra-demos.html)
+* [CloudLabs](https://cloudlabs.apstra.com/login) (Hands-on training)
 
 ## Additional Information 
-* [Qualified Devices and OS Versions]()
-* [Customer References and Stories]()
+* [Qualified Devices and OS Versions](https://www.juniper.net/documentation/us/en/software/apstra4.2/apstra-user-guide/topics/topic-map/devices-qualified.html)
+* [Customer References and Stories](https://www.juniper.net/us/en/customers.html?filters=product-category:data-center,product-category:network-automation)
  
