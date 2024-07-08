@@ -8,10 +8,10 @@ Juniper Extension Toolkit (JET) provides a standards-based interface for customi
 * Concurrently configure a device using separate instances of the ephemeral database  
 
 ## Getting Started
-* [JET Developer Guide]()
-* [Overview of the JET API's]()
-* [JET IDL files on GitHub]()
-* [Ephemeral Configuration Database]()
+* [JET Developer Guide](https://www.juniper.net/documentation/us/en/software/junos/jet-developer/topics/concept/juniper-extenion-toolkit-overview.html)
+* [Overview of the JET API's](https://www.juniper.net/documentation/us/en/software/junos/jet-api/topics/concept/jet-apis.html)
+* [JET IDL files on GitHub](https://github.com/Juniper/junos-extension-toolkit)
+* [Ephemeral Configuration Database](https://www.juniper.net/documentation/us/en/software/junos/junos-xml-protocol/topics/concept/ephemeral-configuration-database-overview.html)
 
 ## Supported Releases
 *  \>= Junos OS 16.1 
