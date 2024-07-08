@@ -27,7 +27,17 @@
 
 ## Python
 ### What is Python on box? 
+Python scripts can be created and executed on Junos OS devices.
+
+### Getting Started with Python
+
+### Python Supported Release
 
 
 ## SLAX
 ### What is SLAX?
+SLAX is an alternate syntax for XSLT, that has a distinct syntax similar to C and Perl. 
+
+### Getting Started with SLAX
+
+### SLAX Supported Releases
