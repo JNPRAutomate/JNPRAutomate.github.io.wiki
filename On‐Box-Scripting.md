@@ -42,5 +42,5 @@ SLAX is an alternate syntax for XSLT, that has a distinct syntax similar to C an
 
 ### SLAX Supported Releases
 
-##PyEZ
+## PyEZ
 ### What is PyEZ?
