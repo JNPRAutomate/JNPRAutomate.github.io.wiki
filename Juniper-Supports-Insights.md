@@ -15,6 +15,6 @@ Juniper Support Insights (JSI) is a cloud-based support solution that gives IT a
 * Contact is your sales representative or services team
 
 ## Additional Information 
-* [Datasheet]()
-* [At-A-Glance]()
+* [Datasheet](https://www.juniper.net/content/dam/www/assets/datasheets/us/en/services/juniper-support-insights.pdf)
+* [At-A-Glance](https://www.juniper.net/content/dam/www/assets/flyers/us/en/at-a-glance-juniper-support-insights.pdf)
  
