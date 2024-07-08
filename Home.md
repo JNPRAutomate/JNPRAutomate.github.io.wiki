@@ -1,7 +1,7 @@
 # Network Automation with Juniper Networks Wiki
 
 ## Juniper Automation Products
-* Juniper Mist Cloud
+* [Juniper Mist Cloud](https://github.com/JNPRAutomate/JNPRAutomate.github.io/wiki/Juniper-Mist-Cloud)
 * Juniper Apstra
 * Juniper Paragon
 * Security Director Cloud
