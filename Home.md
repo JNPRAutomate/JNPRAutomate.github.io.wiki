@@ -19,14 +19,14 @@
 * [Junos PyEZ](https://github.com/JNPRAutomate/JNPRAutomate.github.io/wiki/Junos-PyEZ)
 * [SLAX](https://github.com/JNPRAutomate/JNPRAutomate.github.io/wiki/SLAX)
 * [NETCONF Libraries](https://github.com/JNPRAutomate/JNPRAutomate.github.io/wiki/NETCONF-Libraries)
-* Juniper Extension Toolkit
+* [Juniper Extension Toolkit](https://github.com/JNPRAutomate/JNPRAutomate.github.io/wiki/JET)
 
 ## On-Box Features & Functionality
 * [ZTP & SZTP](https://github.com/JNPRAutomate/JNPRAutomate.github.io/wiki/ZTP-and-SZTP) 
 * [NETCONF](https://github.com/JNPRAutomate/JNPRAutomate.github.io/wiki/NETCONF)
 * [YANG](https://github.com/JNPRAutomate/JNPRAutomate.github.io/wiki/YANG)
 * [REST](https://github.com/JNPRAutomate/JNPRAutomate.github.io/wiki/REST)
-* Commit, Op, Event, and SNMP Scripts
+* [Commit, Op, Event, and SNMP Scripts](https://github.com/JNPRAutomate/JNPRAutomate.github.io/wiki/On%E2%80%90Box-Scripting)
 
 ## Telemetry
 * [Juniper Telemetry Interface](https://github.com/JNPRAutomate/JNPRAutomate.github.io/wiki/Juniper-Telemetry-Interface)
