@@ -39,6 +39,8 @@ Python scripts can be created and executed on Junos OS devices.
 SLAX is an alternate syntax for XSLT, that has a distinct syntax similar to C and Perl. 
 
 ### Getting Started with SLAX
+[Automation Scripting User Guide](https://www.juniper.net/documentation/us/en/software/junos/automation-scripting/index.html)
+[SLAX Overview](https://www.juniper.net/documentation/us/en/software/junos/automation-scripting/topics/concept/junos-script-automation-slax-overview.html)
 
 ### SLAX Supported Releases
  \>= Junos OS 8.2
