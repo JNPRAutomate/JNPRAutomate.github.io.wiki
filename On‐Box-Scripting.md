@@ -14,12 +14,14 @@
 * Monitor the overall status of a device by creating a general operation script that periodically checks network warning parameters, such as high CPU usage.  
 
 ## Event Scripts
+
 * Automatically diagnose and fix problems in the network
 * Monitor the overall status of a device
 * Run automatically as part of an event policy that detects periodic error conditions
 * Change the configuration in response to a problem
 
 ## SNMP Scripts
+SNMP scripts allow custom MIB support for a MIB that is not supported in Junos OS. They are triggered when the SNMP manager requests information from the SNMP agent for an OID that is mapped to an SNMP script for an unsupported OID.
 *  Support for custom MIBs that are not implemented in Junos OS 
 
 
