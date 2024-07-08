@@ -34,8 +34,8 @@ Python scripts can be created and executed on Junos OS devices.
 * [Understanding Python Automation Scripts](https://www.juniper.net/documentation/us/en/software/junos/automation-scripting/topics/concept/junos-script-automation-python-scripts-overview.html)
 
 ### Python Supported Release
-\>= Junos OS 16.1
-All Junos OS Evolved
+* \>= Junos OS 16.1
+* All Junos OS Evolved
 
 ## SLAX
 ### What is SLAX?
@@ -46,5 +46,5 @@ SLAX is an alternate syntax for XSLT, that has a distinct syntax similar to C an
 * [SLAX Overview](https://www.juniper.net/documentation/us/en/software/junos/automation-scripting/topics/concept/junos-script-automation-slax-overview.html)
 
 ### SLAX Supported Releases
- \>= Junos OS 8.2
-All Junos OS Evolved
+*  \>= Junos OS 8.2
+* All Junos OS Evolved
