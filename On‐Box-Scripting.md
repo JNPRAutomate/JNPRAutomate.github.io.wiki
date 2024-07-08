@@ -48,3 +48,15 @@ SLAX is an alternate syntax for XSLT, that has a distinct syntax similar to C an
 ### SLAX Supported Releases
 *  \>= Junos OS 8.2
 * All Junos OS Evolved
+
+## XSLT
+### What is XSLT?
+Extensible Stylesheet Language Transformations (XSLT) is the standard for processing Extensible Markup Language (XML) data. 
+
+### Getting Started with XSLT
+* [Automation Scripting User Guide](https://www.juniper.net/documentation/us/en/software/junos/automation-scripting/index.html)
+* [XSLT Overview](https://www.juniper.net/documentation/us/en/software/junos/automation-scripting/topics/concept/junos-script-automation-xslt-overview.html)
+
+### XSLT Supported Releases
+*  \>= Junos OS 8.2
+* All Junos OS Evolved
