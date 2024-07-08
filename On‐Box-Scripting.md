@@ -30,7 +30,8 @@
 Python scripts can be created and executed on Junos OS devices.
 
 ### Getting Started with Python
-[Automation Scripting User Guide](https://www.juniper.net/documentation/us/en/software/junos/automation-scripting/index.html)
+[Automation Scripting User Guide](https://www.juniper.net/documentation/us/en/software/junos/automation-scripting/index.html) 
+
 [Understanding Python Automation Scripts](https://www.juniper.net/documentation/us/en/software/junos/automation-scripting/topics/concept/junos-script-automation-python-scripts-overview.html)
 
 ### Python Supported Release
