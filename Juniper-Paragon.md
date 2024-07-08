@@ -19,4 +19,7 @@ A suite of products primarily targeted at automating use cash in wide area netwo
 
 ## Additional Information 
 * [Paragon Website](https://www.juniper.net/us/en/solutions/automation/paragon.html)
+
+## Paragon GitHub
+https://github.com/Juniper/healthbot-rules
  
