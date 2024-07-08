@@ -1,4 +1,5 @@
 # Network Automation with Juniper Networks Wiki
+![FlowChart](https://github.com/JNPRAutomate/JNPRAutomate.github.io/assets/15332231/1f5246e9-74fe-4659-9088-5ae16c57ca6b)
 
 ## Juniper Automation Products
 * [Juniper Mist Cloud](https://github.com/JNPRAutomate/JNPRAutomate.github.io/wiki/Juniper-Mist-Cloud)
