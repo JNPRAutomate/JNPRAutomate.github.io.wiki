@@ -22,7 +22,6 @@
 
 ## SNMP Scripts
 SNMP scripts allow custom MIB support for a MIB that is not supported in Junos OS. They are triggered when the SNMP manager requests information from the SNMP agent for an OID that is mapped to an SNMP script for an unsupported OID.
-*  Support for custom MIBs that are not implemented in Junos OS 
 
 
 # ON-BOX SUPPORTED SCRIPTING LANGUAGES: PYTHON, SLAX, AND XSLT
