@@ -1,6 +1,5 @@
 
 <img width="413" alt="Netconf1" src="https://github.com/JNPRAutomate/JNPRAutomate.github.io/assets/171876723/30d7e95e-5dbf-4481-bac3-c7580874a850">
-![Netconf](https://github.com/JNPRAutomate/JNPRAutomate.github.io/assets/171876723/8702e06e-7976-4346-a1e6-e2447a40bd8e)
 
 ## What Is It? 
 NETCONF (RFC 6241) provides a standards-based approach to network device management. It encounters content, operations, and messages over SSH, TLS or HHTPS. 
