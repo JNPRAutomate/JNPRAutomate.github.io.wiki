@@ -1,3 +1,5 @@
+![NetworkAutomation](https://github.com/JNPRAutomate/JNPRAutomate.github.io/assets/15332231/96811ee5-02be-42a9-a682-fc294fab572c)
+
 ## What Is It? 
 NETCONF (RFC 6241) provides a standards-based approach to network device management. It encounters content, operations, and messages over SSH, TLS or HHTPS. 
 
