@@ -1,4 +1,3 @@
-![ZTP SZTP](https://github.com/JNPRAutomate/JNPRAutomate.github.io/assets/171876723/36fb6b26-6b49-400f-932d-9b632c9e9248)
 
 ## What Is It? 
 Zero Touch Provisioning and Secure ZTP allow the user to install a specific software release and configuration file through a management or network port using protocols like DCHP. 
