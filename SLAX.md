@@ -9,7 +9,7 @@ SLAX is an efficient and comfortable syntax for XSLT, modeled after PERL and zc.
 
 ## Getting Started
 * [SLAX Overview](https://www.juniper.net/documentation/us/en/software/junos/automation-scripting/topics/concept/junos-script-automation-slax-overview.html)
-* [SLAX Manual](libslax.readthedocs.io)
+* [SLAX Manual](ttps://libslax.readthedocs.io)
 * [Applying Junos Automation (SLAX 1.0)](https://www.juniper.net/documentation/en_US/day-one-books/archive/TW_Applying_Junos_Automation.zip)
 * [Mastering Junos Automation (SLAX 1.0)](https://www.juniper.net/documentation/en_US/day-one-books/archive/TW_Mastering_Automation.zip)
 * [Junos Automation Reference for SLAX 1.0](https://www.juniper.net/documentation/en_US/day-one-books/archive/TW_Junos_Automation_Reference.pdf)
