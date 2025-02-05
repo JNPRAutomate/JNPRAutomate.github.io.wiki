@@ -20,6 +20,7 @@ Juniper software solution that automates data center network design, configurati
 * [Qualified Devices and OS Versions](https://www.juniper.net/documentation/us/en/software/apstra4.2/apstra-user-guide/topics/topic-map/devices-qualified.html)
 * [Customer References and Stories](https://www.juniper.net/us/en/customers.html?filters=product-category:data-center,product-category:network-automation)
 
-## Apstra GitHub
-https://github.com/apstra
+## Apstra GitHub Accounts
+Engineering focused: https://github.com/apstra  
+Customer focused: https://github.com/Juniper-SE
  
