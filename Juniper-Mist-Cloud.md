@@ -23,4 +23,5 @@ AI-native, cloud management platform focused on delivering a superior user exper
 
 ## Mist GitHub
 Mist Systems: https://github.com/mistsys \
-Mist Automation & Programmability: https://github.com/Mist-Automation-Programmability
+Mist Automation & Programmability: https://github.com/Mist-Automation-Programmability \
+Mist Library of Scripts: https://github.com/tmunzer/mist_library
