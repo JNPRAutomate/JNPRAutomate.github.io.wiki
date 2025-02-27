@@ -9,7 +9,7 @@ Junos Snapshot Administrator in Python enables you to capture the audit snapshot
 ## Getting Started
 * [Network Auditing Tool Video](https://www.youtube.com/watch?v=it4HxJq0jR0)
 * [Documentation](https://www.juniper.net/documentation/product/us/en/junos-snapshot-administrator-in-python/)
-* [JNSAPy on Github](https://github.com/Juniper/jsnapy#readme)
+* [JSNAPy on Github](https://github.com/Juniper/jsnapy#readme)
 
 ## Supported Releases
 *  \>= Junos OS 11.4
