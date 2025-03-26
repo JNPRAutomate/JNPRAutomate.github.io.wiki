@@ -26,9 +26,9 @@ Mist Systems: https://github.com/mistsys \
 Mist Automation & Programmability: https://github.com/Mist-Automation-Programmability \
 Mist Library of Scripts: https://github.com/tmunzer/mist_library
 
+## ServiceNow Integrations
+* [ServiceNow store with Juniper integrations](https://store.servicenow.com/sn_appstore_store.do#!/store/search?q=juniper)
+
 ## Mist Providers
 * [Terraform registry with latest Mist Provider](https://registry.terraform.io/providers/Juniper/mist/latest)
 * [Pulumi registry with latest Mist Provider](https://www.pulumi.com/registry/packages/junipermist/)
-
-## ServiceNow Integrations
-* [ServiceNow store with Juniper integrations](https://store.servicenow.com/sn_appstore_store.do#!/store/search?q=juniper)
