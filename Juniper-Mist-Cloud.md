@@ -29,3 +29,6 @@ Mist Library of Scripts: https://github.com/tmunzer/mist_library
 ## Mist Providers
 * [Terraform registry with latest Mist Provider](https://registry.terraform.io/providers/Juniper/mist/latest)
 * [Pulumi registry with latest Mist Provider](https://www.pulumi.com/registry/packages/junipermist/)
+
+## ServiceNow Integrations
+* [ServiceNow store with Juniper integrations](https://store.servicenow.com/sn_appstore_store.do#!/store/search?q=juniper)
