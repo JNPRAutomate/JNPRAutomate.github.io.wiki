@@ -49,7 +49,7 @@ SLAX is an alternate syntax for XSLT, that has a distinct syntax similar to C an
 * [SLAX Overview](https://www.juniper.net/documentation/us/en/software/junos/automation-scripting/topics/concept/junos-script-automation-slax-overview.html)
 
 ### SLAX Supported Releases
-*  \>= Junos OS 8.2
+*  \>= Junos OS 8.2 (15.1 for SNMP Scripts)
 * All Junos OS Evolved
 
 ## XSLT
