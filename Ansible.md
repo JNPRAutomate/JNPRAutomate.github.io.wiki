@@ -16,8 +16,9 @@ Ansible is an open-source, agentless automation software platform written in Pyt
 * \>= Junos OS 12.3
 * All Junos OS Evolved
 ### Using Ansible with Junos
-* [Installation Instructions](https://docs.ansible.com/ansible/latest/installation_guide/intro_installation.html)
+* Install the juniper.device collection: `ansible-galaxy collection install juniper.device`
 * [Documentation](https://www.juniper.net/documentation/us/en/software/junos-ansible/ansible/topics/concept/junos-ansible-modules-overview.html)
+* [Ansible for Junos Troubleshooting Summary](https://www.juniper.net/documentation/us/en/software/junos-ansible/ansible/topics/concept/junos-ansible-troubleshooting-error-summary.html)
 * [Examples on GitHub](https://github.com/Juniper/junosautomation/tree/master/ansible)
 ### Contribute to Open-Source
 * [Juniper Ansible Collection for Junos](https://github.com/Juniper/ansible-junos-stdlib)
